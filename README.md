@@ -10,10 +10,15 @@
 
 ## 🔀 交换机
 
-| 仓库 | 说明 |
-| --- | --- |
-| [RTLPlayground-kids](https://github.com/shengshengbaobao/RTLPlayground-kids) | RTL8373 童话小交换机 · 幼儿园童趣双主题固件（彩虹糖果屋 / 晚安星空屋） |
-| [RTLPlayground](https://github.com/shengshengbaobao/RTLPlayground) | RTL8372 / RTL8373 2.5G 交换机固件开发实验场（fork） |
+三个 RTL8372 / RTL8373 仓库都在这里，按「从旧到新」排：
+
+| 仓库 | 是什么 | 界面主题 |
+| --- | --- | --- |
+| [RTLPlayground](https://github.com/shengshengbaobao/RTLPlayground) | 🕰️ **老版**（fork，已停更）· 固件实验场 | 🎃 星夜南瓜 / 🌾 燕麦童话（+ 🐿️ 松鼠 / 🦉 猫头鹰） |
+| [RTLPlayground-kids](https://github.com/shengshengbaobao/RTLPlayground-kids) | 🧪 **固件源码仓**（固件源码 + 主题，可编译出 .bin） | 🌈 彩虹糖果屋 / 🌙 晚安星空屋 |
+| [RTLPlayground-kids-theme](https://github.com/shengshengbaobao/RTLPlayground-kids-theme) | 🎨 **主题作品仓**（成品页面 / 生成脚本 / 真机截图 / 现成固件） | 🌈 彩虹糖果屋 / 🌙 晚安星空屋 |
+
+> 只想看这三个：点 [`topic:rtl8373`](https://github.com/shengshengbaobao?tab=repositories&q=topic%3Artl8373) 筛选；或在仓库列表把排序改成 **Name**，`RTLPlayground*` 三个会挨在一起。
 
 ## 📶 路由器
 
